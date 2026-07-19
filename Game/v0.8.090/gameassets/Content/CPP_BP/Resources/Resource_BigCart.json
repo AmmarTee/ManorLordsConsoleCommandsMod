@@ -1,0 +1,214 @@
+[
+  {
+    "Type": "BlueprintGeneratedClass",
+    "Name": "Resource_BigCart_C",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BlueprintGeneratedClass'",
+    "Package": "ManorLords/Content/CPP_BP/Resources/Resource_BigCart",
+    "Properties": {
+      "SimpleConstructionScript": {
+        "ObjectName": "SimpleConstructionScript'Resource_BigCart_C:SimpleConstructionScript_0'",
+        "ObjectPath": "ManorLords/Content/CPP_BP/Resources/Resource_BigCart.5"
+      }
+    },
+    "SuperStruct": {
+      "ObjectName": "Class'Resource'",
+      "ObjectPath": "/Script/ManorLords"
+    },
+    "ChildProperties": [
+      {
+        "Type": "ObjectProperty",
+        "Name": "StaticMesh",
+        "Flags": "RF_Public | RF_LoadCompleted",
+        "ElementSize": 8,
+        "PropertyFlags": "BlueprintVisible | InstancedReference | NonTransactional",
+        "PropertyClass": {
+          "ObjectName": "Class'StaticMeshComponent'",
+          "ObjectPath": "/Script/Engine"
+        }
+      }
+    ],
+    "ClassFlags": "CLASS_Config | CLASS_ReplicationDataIsSetUp | CLASS_CompiledFromBlueprint | CLASS_HasInstancedReference",
+    "ClassWithin": {
+      "ObjectName": "Class'Object'",
+      "ObjectPath": "/Script/CoreUObject"
+    },
+    "ClassConfigName": "Engine",
+    "bCooked": true,
+    "ClassDefaultObject": {
+      "ObjectName": "Resource_BigCart_C'Default__Resource_BigCart_C'",
+      "ObjectPath": "ManorLords/Content/CPP_BP/Resources/Resource_BigCart.1"
+    },
+    "EditorTags": {
+      "BlueprintType": "BPTYPE_Normal"
+    }
+  },
+  {
+    "Type": "Resource_BigCart_C",
+    "Name": "Default__Resource_BigCart_C",
+    "Flags": "RF_Public | RF_Transactional | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ManorLords/Content/CPP_BP/Resources/Resource_BigCart.Resource_BigCart_C'",
+    "Package": "ManorLords/Content/CPP_BP/Resources/Resource_BigCart",
+    "Properties": {
+      "resType": "res_bigcart",
+      "amt": 1,
+      "Type": 109,
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Default__Resource_BigCart_C:StaticMeshComponent0'",
+        "ObjectPath": "ManorLords/Content/CPP_BP/Resources/Resource_BigCart.6"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Default__Resource_BigCart_C:StaticMeshComponent0'",
+        "ObjectPath": "ManorLords/Content/CPP_BP/Resources/Resource_BigCart.6"
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot_GEN_VARIABLE",
+    "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "BlueprintGeneratedClass'Resource_BigCart_C'",
+      "ObjectPath": "ManorLords/Content/CPP_BP/Resources/Resource_BigCart.0"
+    }
+  },
+  {
+    "Type": "SCS_Node",
+    "Name": "SCS_Node_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SCS_Node'",
+    "Outer": {
+      "ObjectName": "SimpleConstructionScript'Resource_BigCart_C:SimpleConstructionScript_0'",
+      "ObjectPath": "ManorLords/Content/CPP_BP/Resources/Resource_BigCart.5"
+    },
+    "Properties": {
+      "ComponentClass": {
+        "ObjectName": "Class'SceneComponent'",
+        "ObjectPath": "/Script/Engine"
+      },
+      "ComponentTemplate": {
+        "ObjectName": "SceneComponent'Resource_BigCart_C:DefaultSceneRoot_GEN_VARIABLE'",
+        "ObjectPath": "ManorLords/Content/CPP_BP/Resources/Resource_BigCart.2"
+      },
+      "VariableGuid": "857B6789-409C8561-C5EBF38F-9C0F26F7",
+      "InternalVariableName": "DefaultSceneRoot"
+    }
+  },
+  {
+    "Type": "SCS_Node",
+    "Name": "SCS_Node_3",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SCS_Node'",
+    "Outer": {
+      "ObjectName": "SimpleConstructionScript'Resource_BigCart_C:SimpleConstructionScript_0'",
+      "ObjectPath": "ManorLords/Content/CPP_BP/Resources/Resource_BigCart.5"
+    },
+    "Properties": {
+      "ComponentClass": {
+        "ObjectName": "Class'StaticMeshComponent'",
+        "ObjectPath": "/Script/Engine"
+      },
+      "ComponentTemplate": {
+        "ObjectName": "StaticMeshComponent'Resource_BigCart_C:StaticMesh_GEN_VARIABLE'",
+        "ObjectPath": "ManorLords/Content/CPP_BP/Resources/Resource_BigCart.7"
+      },
+      "ParentComponentOrVariableName": "StaticMeshComponent0",
+      "bIsParentComponentNative": true,
+      "VariableGuid": "58640682-4DF8E75F-D9950BA4-C0705295",
+      "InternalVariableName": "StaticMesh"
+    }
+  },
+  {
+    "Type": "SimpleConstructionScript",
+    "Name": "SimpleConstructionScript_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SimpleConstructionScript'",
+    "Outer": {
+      "ObjectName": "BlueprintGeneratedClass'Resource_BigCart_C'",
+      "ObjectPath": "ManorLords/Content/CPP_BP/Resources/Resource_BigCart.0"
+    },
+    "Properties": {
+      "RootNodes": [
+        {
+          "ObjectName": "SCS_Node'Resource_BigCart_C:SimpleConstructionScript_0.SCS_Node_3'",
+          "ObjectPath": "ManorLords/Content/CPP_BP/Resources/Resource_BigCart.4"
+        }
+      ],
+      "AllNodes": [
+        {
+          "ObjectName": "SCS_Node'Resource_BigCart_C:SimpleConstructionScript_0.SCS_Node_3'",
+          "ObjectPath": "ManorLords/Content/CPP_BP/Resources/Resource_BigCart.4"
+        }
+      ],
+      "DefaultSceneRootNode": {
+        "ObjectName": "SCS_Node'Resource_BigCart_C:SimpleConstructionScript_0.SCS_Node_0'",
+        "ObjectPath": "ManorLords/Content/CPP_BP/Resources/Resource_BigCart.3"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "Resource_BigCart_C'Default__Resource_BigCart_C'",
+      "ObjectPath": "ManorLords/Content/CPP_BP/Resources/Resource_BigCart.1"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'work_handcart_static'",
+        "ObjectPath": "ManorLords/Content/NotStronghold/Units/VAT_Sets/WorkSet/Tools/Handcart/work_handcart_static.2"
+      },
+      "bUseDefaultCollision": false,
+      "OverrideMaterials": [
+        null,
+        null
+      ],
+      "bReceivesDecals": false,
+      "bRenderCustomDepth": true,
+      "CustomDepthStencilValue": 255,
+      "BodyInstance": {
+        "ObjectType": "ECollisionChannel::ECC_WorldDynamic",
+        "CollisionProfileName": "BlockAllDynamic"
+      },
+      "RelativeScale3D": {
+        "X": 0.5,
+        "Y": 0.5,
+        "Z": 0.5
+      },
+      "bHiddenInGame": true
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMesh_GEN_VARIABLE",
+    "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "BlueprintGeneratedClass'Resource_BigCart_C'",
+      "ObjectPath": "ManorLords/Content/CPP_BP/Resources/Resource_BigCart.0"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_MERGED_BP_tradingWagon_staticResource'",
+        "ObjectPath": "ManorLords/Content/NotStronghold/Buildings/Merged/SM_MERGED_BP_tradingWagon_staticResource.2"
+      },
+      "OverrideMaterials": [
+        null
+      ],
+      "bReceivesDecals": false,
+      "RelativeLocation": {
+        "X": 212.07011,
+        "Y": 0.0,
+        "Z": -78.07199
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": -90.000015,
+        "Roll": 20.000263
+      }
+    }
+  }
+]
